@@ -1,0 +1,5 @@
+path: /home/jovyan/diploma/data_yolo_vehicle_detection_based_on_uav
+train: images/train
+val: images/val
+names:
+  0: vehicle
